@@ -28,22 +28,18 @@ The extension is published under GNU LGPL v3 open source license
 <a name="introduction"></a>
 # Introduction 
 This is an extension for creating links between MVS Dataset and file in zOS Unix system. 
-Extension supports OCOPY Command.
-Following patterns are supported.
+Extension supports OCOPY Command.  
+Following patterns are supported.  
 
 •	A member of a partitioned data set (PDS or PDSE) to a file
-
 •	An MVS sequential data set to a file
-
 •	A file to a member of a PDS or PDSE
-
 •	A file to a sequential data set
 
 
-
 <a name="situation"></a>
-# In what situation should you install this extension?
-If your application consists Mainframe JCL's, use this extension.
+# In what situation should you install this extension?  
+If your application consists in Mainframe JCL's, use this extension.  
 
 Use Cases of Extension:
 - 
@@ -58,7 +54,7 @@ Useful for App to App dependencies in CAST Imaging.
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
 It executes during end application step in the application analysis.
 Furthermore, it has been tested with:    
-- CAST AIP 8.3.44
+- CAST AIP 8.3.44  
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers
@@ -121,7 +117,9 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 
 ## List of custom objects
 
-|4200006|Unknown JCL Dataset|
+| Object type ID         | Object type description |
+| -----------------------|:-----------------------:|
+| 4200006                | Unknown JCL Dataset     |
 
 
 ## List of links between custom objects
@@ -131,12 +129,13 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 
 
 <a name="graphical"></a>
-## Sample graphical view in Enlighten
+## Sample graphical view in Enlighten / Imaging   
 ![zOS_control_to_cobol](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.zos.unix.ocopy/main/OCOPY.JPG)
 
 <a name="rules"></a>
 ## List of quality rules
-none
+
+- none
 
 
 <a name="knownIssues"></a>
@@ -146,11 +145,12 @@ none
 
 <a name="limitations"></a>
 # Limitations and potential enhancements
-None
+
+- none 
 
 <a name="rn"></a>
 # Release Notes
 
 ## Version 1.0.0 Release Notes
-* Initial version created by Cast labs Community.
-support of OCOPY Command.
+* Initial version created by Cast labs Community.  
+* Support of OCOPY Command.  
