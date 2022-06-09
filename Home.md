@@ -43,11 +43,14 @@ Following patterns are supported.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-If your application consists Mainframe application, use this extension.
+If your application consists Mainframe JCL's, use this extension.
 
 Use Cases of Extension:
 - 
 Analyse JCL/Procedure files to detect zOS unix file and create link between JCL Dataset and the file.
+
+Useful for App to App dependencies in CAST Imaging.
+
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
