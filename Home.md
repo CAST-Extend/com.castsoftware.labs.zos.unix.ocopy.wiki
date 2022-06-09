@@ -32,9 +32,13 @@ Extension supports OCOPY Command.
 Following patterns are supported.
 
 •	A member of a partitioned data set (PDS or PDSE) to a file
+
 •	An MVS sequential data set to a file
+
 •	A file to a member of a PDS or PDSE
+
 •	A file to a sequential data set
+
 
 
 <a name="situation"></a>
