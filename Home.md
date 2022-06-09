@@ -56,7 +56,7 @@ Useful for App to App dependencies in CAST Imaging.
 # CAST AIP versions compatibility
 
 This extension is compatible with all AIP versions from 8.3.0, and will be also in future versions.
-It relies on UA.  It also an application end extension.  
+It executes during end application step in the application analysis.
 Furthermore, it has been tested with:    
 - CAST AIP 8.3.44
 
@@ -107,13 +107,8 @@ Simply right click the "combined group" schema and then select Manage Extensions
 ## Source preparation and analysis configuration instructions
 Note:
 
-1. Use it along with com.castsoftware.labs.ctl.discover to create '.ctl' files.
-2. Select this extension UA for analyzing Control parameter folder.
-
 <a name="analysis"></a>
 ## Analysis processing
-It has UA End application step.
-UA Creates ctl objects.
 End application step creates link between JCL Step and Unix file and  also write link between MVS JCL Dataset and the Unix file.
 
 ## Checks to be performed upon analysis
