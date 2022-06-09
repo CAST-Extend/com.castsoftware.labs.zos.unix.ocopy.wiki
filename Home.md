@@ -121,7 +121,6 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 
 ## List of custom objects
 
-## List of custom objects
 |4200006|Unknown JCL Dataset|
 
 
