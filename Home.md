@@ -31,10 +31,10 @@ This is an extension for creating links between MVS Dataset and file in zOS Unix
 Extension supports OCOPY Command.  
 Following patterns are supported.  
 
-•	A member of a partitioned data set (PDS or PDSE) to a file
-•	An MVS sequential data set to a file
-•	A file to a member of a PDS or PDSE
-•	A file to a sequential data set
+* A member of a partitioned data set (PDS or PDSE) to a file  
+* An MVS sequential data set to a file  
+* A file to a member of a PDS or PDSE  
+* A file to a sequential data set  
 
 
 <a name="situation"></a>
@@ -43,7 +43,7 @@ If your application consists in Mainframe JCL's, use this extension.
 
 Use Cases of Extension:
 - 
-Analyse JCL/Procedure files to detect zOS unix file and create link between JCL Dataset and the file.
+Analyse JCL/Procedure files to detect z/Unix file and create link between JCL Dataset and the file.
 
 Useful for App to App dependencies in CAST Imaging.
 
