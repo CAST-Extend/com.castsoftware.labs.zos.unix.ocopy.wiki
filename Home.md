@@ -154,3 +154,5 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast labs Community.  
 * Support of OCOPY Command.  
+## Version 1.0.1 Release Notes
+it is now supported in V3
